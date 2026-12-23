@@ -24,3 +24,5 @@ Nhalf = round(1/fs/2/Tstep);     % steps in half a switching period
 Nper  = 2*Nhalf;                 % steps in one switching period
 Nd    = round(Td/2/Tstep);       % steps in half the dead time
 Non   = Nhalf - 2*Nd;            % steps a switch is on
+
+
