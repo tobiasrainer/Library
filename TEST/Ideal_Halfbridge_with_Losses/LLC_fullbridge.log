@@ -1,0 +1,15 @@
+LTspice 26.2.1 for Windows
+Circuit: C:\Users\torai\Documents\dev\Library\TEST\Ideal_Halfbridge_with_Losses\LLC_fullbridge.net
+Start Time: Thu Dec 24 13:22:02 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Per .tran options, skipping operating point for transient analysis.
+
+Files loaded:
+C:\Users\torai\Documents\dev\Library\TEST\Ideal_Halfbridge_with_Losses\LLC_fullbridge.net
+C:\Users\torai\AppData\Local\LTspice\lib\cmp\standard.dio
+
+Total elapsed time: 0.839 seconds.
